@@ -14,10 +14,14 @@ Public API:
     StrMinLength         - state[key] string length >= min_length
     ValueEquals          - dot-notation path equals expected value
 
+    KeywordOverlap       - cross-run LLM output consistency (keyword overlap ratio)
+    DictEquals           - cross-run deterministic dict output exact match
+
     LLMJudgeAssertion    - Future LLM-as-judge assertion (raises NotImplementedError)
 """
 
 from .assertion import Assertion, AssertionResult
+from .consistency_assertions import DictEquals, KeywordOverlap
 from .keyword_assertions import (
     DictHasKeys,
     KeyIsDict,
@@ -41,5 +45,7 @@ __all__ = [
     "StrContainsAny",
     "StrMinLength",
     "ValueEquals",
+    "KeywordOverlap",
+    "DictEquals",
     "LLMJudgeAssertion",
 ]
