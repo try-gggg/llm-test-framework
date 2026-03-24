@@ -1,0 +1,13 @@
+[project]
+name = "llm-test-framework"
+version = "0.1.0"
+description = "Behavioral assertion framework for ClawTower LLM workflow outputs"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
